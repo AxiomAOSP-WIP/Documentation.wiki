@@ -16,6 +16,7 @@ First Update in November 2022
 - Added long press to flashlight
 - Experimental changes connected with deepsleep
 - Some other changes
+- Added Aperture Camera App from Lineage
 
 **!NOTICE! If you updating to this version VIA OTA you propably need give access to INTERNET for all app manualy**
 
