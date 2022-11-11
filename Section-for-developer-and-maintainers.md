@@ -1,6 +1,6 @@
 # Information for developers
 
-AxiomOS is open source, so if you want to support the project somehow, do for the repository, add changes and create a pull request. Remember to include any comments and necessary dependencies in the PR.
+AxiomOS is open source, so if you want to support the project somehow, do fork of the repository, add changes and create a pull request. Remember to include all comments and necessary dependencies in the PR.
 
 # Building
 
