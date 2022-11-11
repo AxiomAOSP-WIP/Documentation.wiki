@@ -34,4 +34,4 @@ First November Update
 - We have added support for encrypted queries to the DNS server using DNS Crypt Proxy
 - we update filters rules for blocking more malwares
  
-** For more information read our fresh created WIKI on Github **
+**For more information read our fresh created WIKI on Github**
