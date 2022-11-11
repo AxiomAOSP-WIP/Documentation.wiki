@@ -19,3 +19,4 @@ Each of the maintainers or willing to apply for the status of a maintainer must 
 - Each build must be tested for at least 72h before going public, so keep that in mind if you think about AxiomOS
 - Conducting communication with users at the appropriate level of culture
 - If you are a buildbot, we can reject you
+
