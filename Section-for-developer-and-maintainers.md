@@ -26,10 +26,12 @@ Details [Github Generate and add SSH keys](https://docs.github.com/en/authentica
 
 You need to prepare DT in axiom namespace. You need to check and prepare HALS for your device and make PR if you have working hals.
 
-repo init --depth=1 -u https://github.com/AxiomAOSP-WIP/axiom_manifest.git -b tesla-wip-private
-repo sync -c -j$(nproc --all) --force-sync --no-clone-bundle --no-tags
+`repo init --depth=1 -u https://github.com/AxiomAOSP-WIP/axiom_manifest.git -b tesla-wip-private`
 
-lunch axiom_DEVICENAME-BUILDTYPE
-ex. lunch axiom_raphael-user
+`repo sync -c -j$(nproc --all) --force-sync --no-clone-bundle --no-tags`
 
-m bacon
+`lunch axiom_DEVICENAME-BUILDTYPE`
+
+`ex. lunch axiom_raphael-user`
+
+`m bacon`
