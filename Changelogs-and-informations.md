@@ -30,7 +30,8 @@ First Update in November 2022
 First November Update
 
 **Axiom Privacy Guard**
-- we migrate to better server to make sure that ping and conection do Axiom DNS will be more stable.
+- we migrate to better server to make sure that ping and conection to Axiom Private DNS will be more stable.
 - We have added support for encrypted queries to the DNS server using DNS Crypt Proxy
 - we update filters rules for blocking more malwares
  
+** For more information read our fresh created WIKI on Github **
