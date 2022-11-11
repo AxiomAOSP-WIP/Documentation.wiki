@@ -2,7 +2,7 @@
 
 Here will be added all changelogs
 
-## November 2022 - Axiom 1.1
+## November 2022 - Axiom 1.1 RC2
 First Update in November 2022
 
 **Changelog for ROM:**
